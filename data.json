@@ -12202,5 +12202,29 @@
     "source": "CNBC",
     "tagline": "Huang's Capitol Hill clash sparks worry among open-source AI builders",
     "date_added": "2026-12-05"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "source": "TechCrunch",
+    "tagline": "AI safety leaders downplay newly discovered encryption flaws",
+    "date_added": "2026-12-05"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+    "source": "TechCrunch",
+    "tagline": "YouTube tightens the purse strings on AI-generated music",
+    "date_added": "2026-12-05"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZXZIS3BYYkNMOENvVkJxTEJhdU9UckptVUxXdU1vdHBQOVFYTjk0Vk9mMXRGMXFpR3NfMVZxZlU4MDRaMGt5Tk5EbEpDRzJhcE9KYV9yNXp3VlI0UUV3MjdQYUNRYUIyallmQ1c0bjZuR0NnY2VILXd3ZDJxVTlLWFBMMjdDeFU2ckJKSQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "source": "WSJ",
+    "tagline": "Tech's AI Boom Keeps Wall Street in Rally Mode",
+    "date_added": "2026-12-05"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNaFdEaTRhNWNRWThmX0llS3NlYjBpdXVsN1hZVVo0OGtBZ2Z1NjY4RnRnRVk5b1haTUh5WEVpWjBrcC1KUHlGVGVrNW9jSzR3V19uOEhxT3o3U3prenpteDJsQ1ptYlNCalMxLWxXb1gyTWoySjlOTFd5eFp0bmROaUNyLS1BM0lMVmQ0RmF4VmhQQk9jTmtVMGdUeFVMNDhBVEFoSUpfWHRqQjB0ZzBJX2FONU5wemU4SzBGaDJVTTJGbnkxdDJqVldDemp1NFNNbVZJTEc3em9IM2VmUXVsM2ZjOVVNRjM1SGtEX2F3?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "source": "BNN Bloomberg",
+    "tagline": "Major AI systems expose cracks in your online data defenses",
+    "date_added": "2026-12-05"
   }
 ]
